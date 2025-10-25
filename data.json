@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "name": "Serob",
+    "surname": "Khurshudyan",
+    "login": "serob"
+  },
+  {
+    "id": 2,
+    "name": "Serob",
+    "surname": "Khurshudyan",
+    "login": "serob1"
+  },
+  {
+    "id": 3,
+    "name": "Serob",
+    "surname": "Khurshudyan",
+    "login": "serob15",
+    "password": "$2b$10$kZ6mjBCDKdFJppBlfWMrYeMdj91EaW/jaPybdK4kuXB11DLGb70dm"
+  },
+  {
+    "id": 4,
+    "name": "Serob",
+    "surname": "Khurshudyan",
+    "password": "$2b$10$s7MMP.9eZJCh5yCm8.WPXeVx.Axo3NVx42aKZfx/wG49iYZMrQ8hu",
+    "login": "serobNewLogin"
+  }
+]
